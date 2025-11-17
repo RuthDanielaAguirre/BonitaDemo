@@ -1,0 +1,10 @@
+node_modules/
+.pnpm-store/
+.pnpm/
+dist/
+pnpm-workspace.yaml
+pnpm-lock.yaml
+.vite/
+.vscode/
+.idea/
+.DS_Store
